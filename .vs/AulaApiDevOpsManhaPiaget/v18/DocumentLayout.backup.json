@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|c:\\users\\lucas\\source\\repos\\projeto_apidevops_piaget_manha\\aulaapidevopsmanhapiaget\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|solutionrelative:aulaapidevopsmanhapiaget\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|c:\\users\\lucas\\source\\repos\\projeto_apidevops_piaget_manha\\aulaapidevopsmanhapiaget\\models\\servicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|solutionrelative:aulaapidevopsmanhapiaget\\models\\servicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|c:\\users\\lucas\\source\\repos\\projeto_apidevops_piaget_manha\\aulaapidevopsmanhapiaget\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|solutionrelative:aulaapidevopsmanhapiaget\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|c:\\users\\lucas\\source\\repos\\projeto_apidevops_piaget_manha\\aulaapidevopsmanhapiaget\\aulaapidevopsmanhapiaget.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|solutionrelative:aulaapidevopsmanhapiaget\\aulaapidevopsmanhapiaget.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|c:\\users\\lucas\\source\\repos\\projeto_apidevops_piaget_manha\\aulaapidevopsmanhapiaget\\models\\produtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|solutionrelative:aulaapidevopsmanhapiaget\\models\\produtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|c:\\users\\lucas\\source\\repos\\projeto_apidevops_piaget_manha\\aulaapidevopsmanhapiaget\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|solutionrelative:aulaapidevopsmanhapiaget\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|c:\\users\\lucas\\source\\repos\\projeto_apidevops_piaget_manha\\aulaapidevopsmanhapiaget\\data\\aulaapidevopsmanhapiagetcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|solutionrelative:aulaapidevopsmanhapiaget\\data\\aulaapidevopsmanhapiagetcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|c:\\users\\lucas\\source\\repos\\projeto_apidevops_piaget_manha\\aulaapidevopsmanhapiaget\\models\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|solutionrelative:aulaapidevopsmanhapiaget\\models\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|c:\\users\\lucas\\source\\repos\\projeto_apidevops_piaget_manha\\aulaapidevopsmanhapiaget\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFAD6383-3A50-455D-B9D5-BE7145316681}|AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj|solutionrelative:aulaapidevopsmanhapiaget\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AulaApiDevOpsManhaPiaget",
+              "DocumentMoniker": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj",
+              "RelativeDocumentMoniker": "AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj",
+              "ToolTip": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj",
+              "RelativeToolTip": "AulaApiDevOpsManhaPiaget\\AulaApiDevOpsManhaPiaget.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-17T12:32:39.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Servicos.cs",
+              "DocumentMoniker": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Models\\Servicos.cs",
+              "RelativeDocumentMoniker": "AulaApiDevOpsManhaPiaget\\Models\\Servicos.cs",
+              "ToolTip": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Models\\Servicos.cs",
+              "RelativeToolTip": "AulaApiDevOpsManhaPiaget\\Models\\Servicos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T12:08:11.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "AulaApiDevOpsManhaPiaget\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "AulaApiDevOpsManhaPiaget\\Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T12:02:13.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "AulaApiDevOpsManhaPiaget\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Models\\Categoria.cs",
+              "RelativeToolTip": "AulaApiDevOpsManhaPiaget\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T12:07:07.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Produtos.cs",
+              "DocumentMoniker": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Models\\Produtos.cs",
+              "RelativeDocumentMoniker": "AulaApiDevOpsManhaPiaget\\Models\\Produtos.cs",
+              "ToolTip": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Models\\Produtos.cs",
+              "RelativeToolTip": "AulaApiDevOpsManhaPiaget\\Models\\Produtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T12:02:13.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AulaApiDevOpsManhaPiagetContext.cs",
+              "DocumentMoniker": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Data\\AulaApiDevOpsManhaPiagetContext.cs",
+              "RelativeDocumentMoniker": "AulaApiDevOpsManhaPiaget\\Data\\AulaApiDevOpsManhaPiagetContext.cs",
+              "ToolTip": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Data\\AulaApiDevOpsManhaPiagetContext.cs",
+              "RelativeToolTip": "AulaApiDevOpsManhaPiaget\\Data\\AulaApiDevOpsManhaPiagetContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T12:02:13.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\appsettings.json",
+              "RelativeDocumentMoniker": "AulaApiDevOpsManhaPiaget\\appsettings.json",
+              "ToolTip": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\appsettings.json",
+              "RelativeToolTip": "AulaApiDevOpsManhaPiaget\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-17T12:02:13.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Base.cs",
+              "DocumentMoniker": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Models\\Base.cs",
+              "RelativeDocumentMoniker": "AulaApiDevOpsManhaPiaget\\Models\\Base.cs",
+              "ToolTip": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Models\\Base.cs",
+              "RelativeToolTip": "AulaApiDevOpsManhaPiaget\\Models\\Base.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T12:02:13.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Program.cs",
+              "RelativeDocumentMoniker": "AulaApiDevOpsManhaPiaget\\Program.cs",
+              "ToolTip": "C:\\Users\\lucas\\source\\repos\\Projeto_ApiDevOps_Piaget_Manha\\AulaApiDevOpsManhaPiaget\\Program.cs",
+              "RelativeToolTip": "AulaApiDevOpsManhaPiaget\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T12:02:13.102Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
